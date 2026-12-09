@@ -21,8 +21,9 @@ The first public release. Windows 10 and 11 (64-bit), a zip with no installer.
 
 ## Measured
 
-- Sheepy fix (Balanced) on a laptop with Intel Iris Xe graphics at 1080p: the heaviest
-  level from about 94 to about 200 frames a second.
+- Sheepy fix (Balanced), our lab test on a laptop with Intel Iris Xe graphics at 1080p
+  (the game's own files run in Chrome on the laptop's graphics, frames uncapped): the
+  heaviest level from about 94 to about 200 frames a second.
 - Glide 2x on an RTX 3060 PC with a 60 Hz screen, Peregrine's own test game:
   29.6 frames a second shown as 59.5, with about 55 ms of added delay (about 27 ms with
   upscaling alone). Cutting this delay is being worked on.

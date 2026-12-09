@@ -37,8 +37,11 @@ holds "How to use Peregrine.txt".
 
 Only measured numbers, with where they come from:
 
-- **Sheepy fix** (Balanced): on a laptop with Intel Iris Xe graphics at 1080p, the
-  game's heaviest level went from about 94 to about 200 frames a second.
+- **Sheepy fix** (Balanced): in our lab test on a laptop with Intel Iris Xe graphics at
+  1080p (the game's own files run in Chrome on the laptop's graphics, frames uncapped), the
+  game's heaviest level went from about 94 to about 200 frames a second. On a PC that already
+  holds the screen's refresh rate the frame rate stays the same and the graphics card works
+  less.
 - **Glide 2x** on our test PC (RTX 3060, a 60 Hz screen, Windows 11), with Peregrine's
   own test game: 29.6 frames a second shown as 59.5, adding about 55 ms of delay
   (about 27 ms with upscaling alone). Cutting that delay is the next piece of work.
@@ -56,7 +59,8 @@ PC tip helps (each tip says "not measured yet" until it is).
 | Boost: Scaling, Glide and Focus with live numbers (demo numbers). | Focus: full detail where you look (demo numbers). |
 
 The Games and PC tips shots were taken on Windows during our update test, so they show
-a "New version 0.2.1" notice from a test build; 0.2.0 is the current release.
+a "New version 0.2.1" notice and a "Sheepy fix, newer profile (update test)" row from test
+builds; 0.2.0 is the current release.
 
 ## Checking a download
 
@@ -78,7 +82,7 @@ On Linux, check the signature and the files:
 tr a-f A-F < SHA256SUMS.sig | basenc --base16 -d > SHA256SUMS.sig.bin
 openssl pkeyutl -verify -pubin -inkey peregrine-release-key.pem -rawin \
   -in SHA256SUMS -sigfile SHA256SUMS.sig.bin
-sha256sum -c SHA256SUMS
+sha256sum -c --ignore-missing SHA256SUMS
 ```
 
 ## Updates and privacy
